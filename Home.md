@@ -2,7 +2,7 @@ Welcome to our frontend guidelines, style guides and best practices! What you wi
 
 Apart from coding style guides, we’ve added descriptions of tools we use, and how they integrate with our build process.
 
-* (S)CSS guidelines
+* [(S)CSS guidelines](./(S)CSS-Guidelines)
 * JavaScript / Typescript guidelines
 * Liquid Markdown
 * Build process
