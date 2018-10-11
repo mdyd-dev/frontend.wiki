@@ -1,6 +1,8 @@
-# (S)CSS Guidelines
+*Note* This document is a compilation of a few other style guides:
 
-Huge chunk of this document is based on [Airbnb CSS / Sass Styleguide](https://github.com/airbnb/css)
+1. Huge chunk of this document is based on [Airbnb CSS / Sass Styleguide](https://github.com/airbnb/css)
+2. BEM Documentation
+3. ...
 
 
 ## Table of Contents
