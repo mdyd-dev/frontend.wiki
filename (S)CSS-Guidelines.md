@@ -53,7 +53,7 @@ Classes should not be used as hooks for CSS. Use `data` attributes instead.
 
 ### Overview
 
-TODO: Describe modified BEM approach
+[BEM](http://getbem.com/) stands for _Block, Element, Modifier_ and it’s a naming methodology for your CSS classes. 
 
 ## Sass
 
