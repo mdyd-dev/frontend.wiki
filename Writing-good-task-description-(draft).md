@@ -1,6 +1,7 @@
 ## Types of tasks
-* Feature task
+* Feature task (including improvements)
 * Technical task (refactor, update, upgrade)
+* Bug
 
 Good task description should contain every information to complete the task.
 It can be written as a small user story which means it should have this elements:
