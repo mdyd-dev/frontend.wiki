@@ -6,4 +6,4 @@
 * integrated and documented.
 
 ### Done for service means: 
-Every task under the User Story has been completed and any work created is attached to the User Story so the Product Owner can review it and make sure it meets his or her expectations.
+Every task under every [User Story](https://en.wikipedia.org/wiki/User_story) has been completed (as above) and any work created is attached to the User Story so the Product Owner can review it and make sure it meets his or her expectations.
