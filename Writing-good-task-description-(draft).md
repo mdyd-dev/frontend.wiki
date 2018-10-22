@@ -6,5 +6,7 @@
 ### Feature task description
 Good feature task description should contain every information to complete the task.
 It can be written similar to a small user story which means it should have this elements:
-* **As** (person, role), example: _As a logged user, byuing items for over 5000..._
+* **As** (person, role), example: _As a logged user, buying items for over 5000..._
 * **Want** (feature or problem to solve), example: _I want to get 5% discount..._
+* **Because** (the benefit for person), example: _because it will encourage me to next purchases_
+* **Acceptance Criteria**
