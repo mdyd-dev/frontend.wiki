@@ -1,5 +1,6 @@
 ### Done for feature means:
 * coded to standards, 
+* * 
 ** [(S)CSS-Guidelines](https://github.com/mdyd-dev/frontend/wiki/(S)CSS-Guidelines)
 * reviewed, 
 * implemented with unit Test-Driven Development (TDD), 
