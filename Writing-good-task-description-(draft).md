@@ -3,6 +3,8 @@
 * Technical task (refactor, update, upgrade)
 * Bug
 
-Good task description should contain every information to complete the task.
+### Feature task description
+Good feature task description should contain every information to complete the task.
 It can be written similar to a small user story which means it should have this elements:
-* **As** (person, role) example _As a logged user..._
+* **As** (person, role), example: _As a logged user, byuing items for over 5000..._
+* **Want** (feature or problem to solve), example: _I want to get 5% discount..._
